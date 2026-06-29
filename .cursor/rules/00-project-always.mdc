@@ -1,0 +1,11 @@
+# Project Rules
+
+- Canonical docs: `README.md`, `AGENTS.md`, `docs/explanation/scope-contract.md`, `docs/terms.md`, `docs/workflow.md`.
+- **NeNe Trace = defect tracking and traceability** for teams replacing Excel bug sheets.
+- **Canonical terms:** `docs/terms.md` is the single source of truth. Check it before writing identifiers.
+- Do NOT build a generic Jira clone or project management suite.
+- Do NOT add billing, sales pipeline, reconciliation, or document archive domain logic.
+- Follow NENE2 conventions: Handler → UseCase → RepositoryInterface → PdoRepository, OpenAPI-first, Problem Details, tenant isolation.
+- Every mutation must be auditable once runtime is implemented.
+- Issue-driven workflow; no direct commits to `main`; no secrets in git.
+- Fixed local ports: API 9100 · Frontend 5191 · MySQL 3411 · phpMyAdmin 9101.

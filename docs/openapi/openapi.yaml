@@ -1,0 +1,127 @@
+openapi: 3.1.0
+info:
+  title: NeNe Trace API
+  version: 0.1.0
+  description: Self-hosted defect tracking API for structured defect records, evidence, and audit history.
+servers:
+  - url: http://localhost:9100
+    description: Local development
+paths:
+  /health:
+    get:
+      operationId: getHealth
+      summary: Health check
+      responses:
+        '200':
+          description: Health response
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - status
+                properties:
+                  status:
+                    type: string
+                    enum:
+                      - ok
+  /api/v1/projects:
+    get:
+      operationId: listProjects
+      summary: List projects
+      responses:
+        '200':
+          description: Project list
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - data
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Project'
+  /api/v1/projects/{project_id}/defects:
+    get:
+      operationId: listDefects
+      summary: List defects in a project
+      parameters:
+        - $ref: '#/components/parameters/ProjectId'
+      responses:
+        '200':
+          description: Defect list
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - data
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Defect'
+components:
+  parameters:
+    ProjectId:
+      name: project_id
+      in: path
+      required: true
+      schema:
+        type: string
+  schemas:
+    Project:
+      type: object
+      required:
+        - project_id
+        - name
+      properties:
+        project_id:
+          type: string
+        name:
+          type: string
+    Defect:
+      type: object
+      required:
+        - defect_id
+        - project_id
+        - title
+        - status
+        - priority
+        - severity
+      properties:
+        defect_id:
+          type: string
+        project_id:
+          type: string
+        title:
+          type: string
+        description_markdown:
+          type: string
+        status:
+          type: string
+          enum:
+            - new
+            - triaged
+            - in_progress
+            - fixed
+            - verified
+            - closed
+            - wont_fix
+            - duplicate
+        priority:
+          type: string
+          enum:
+            - low
+            - medium
+            - high
+            - critical
+        severity:
+          type: string
+          enum:
+            - minor
+            - major
+            - critical
+            - blocker

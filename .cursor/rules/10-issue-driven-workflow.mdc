@@ -1,0 +1,9 @@
+# Issue Driven Workflow
+
+- All code, documentation, and configuration changes require a GitHub Issue first.
+- Before starting: read `docs/roadmap.md`, `docs/todo/current.md`, and related Issues/PRs.
+- Never commit or push directly to `main`.
+- Branch name: `type/issue-number-summary`.
+- Standard completion: commit → push → PR (`Closes #number`) → checks → merge → sync `main`.
+- Commits use Conventional Commits per `docs/development/commit-conventions.md`; include `(#issue)` in the subject.
+- If the user limits scope, follow that instruction.

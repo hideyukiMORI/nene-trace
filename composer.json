@@ -1,0 +1,28 @@
+{
+  "name": "hideyukimori/nene-trace",
+  "description": "Self-hosted defect tracking with screenshots, Markdown, Mermaid, and audit logs.",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.4",
+    "hideyukimori/nene2": "^1.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "NeneTrace\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "NeneTrace\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "check": [
+      "@test"
+    ],
+    "test": "echo \"No tests yet. Runtime scaffold is pending.\""
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
