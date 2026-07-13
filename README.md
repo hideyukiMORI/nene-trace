@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![PHP 8.4](https://img.shields.io/badge/PHP-8.4-777BB4?logo=php)](https://www.php.net/)
-[![Public](https://img.shields.io/badge/status-public-blue)]()
+[![Status: pre-alpha](https://img.shields.io/badge/status-pre--alpha-lightgrey)]()
 
 **Self-hosted defect tracking for teams that have outgrown Excel bug sheets.**
 
