@@ -5,7 +5,7 @@ NeNe Trace uses issue-driven development and inherits the NENE2 collaboration mo
 ## Standard Flow
 
 1. Create or reuse a GitHub Issue.
-2. Read `docs/todo/current.md`, `docs/roadmap.md`, and the relevant scope docs.
+2. Read the operational log in private `nene-origin/internal-docs/trace/todo/current.md`, `docs/roadmap.md`, and the relevant scope docs.
 3. Branch from `main`: `type/issue-number-summary`.
 4. Implement the smallest useful change.
 5. Update docs when boundaries or contracts change.
