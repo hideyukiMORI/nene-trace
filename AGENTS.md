@@ -21,7 +21,7 @@ Entry point for AI agents working on **NeNe Trace** (public repo `nene-trace`).
 - **NENE2 inheritance:** `docs/inheritance-from-nene2.md`
 - **Coding standards:** `docs/development/coding-standards.md`
 - **Workflow:** `docs/workflow.md`
-- **Current work:** `docs/todo/current.md`
+- **Current work:** private `nene-origin/internal-docs/trace/todo/current.md` (moved out of this public repo; read there for latest status/handoff)
 - **Roadmap:** `docs/roadmap.md`
 
 ## Operating Rules
