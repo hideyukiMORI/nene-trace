@@ -13,8 +13,12 @@ Agent guide for this repository. Cursor summaries live in `.cursor/rules/`.
 | Workflow | `docs/workflow.md` |
 | Commits | `docs/development/commit-conventions.md` |
 | Coding standards | `docs/development/coding-standards.md` |
-| Current tasks | `docs/todo/current.md` |
+| Current tasks | private `nene-origin/internal-docs/trace/todo/current.md` |
 | Roadmap | `docs/roadmap.md` |
+
+> Operational logs (`docs/todo`, `docs/daily`, field-trials) live in the private mirror
+> `nene-origin/internal-docs/trace/`. Read there for the latest status and handoff.
+> This public repo keeps only Diátaxis docs plus ADR/CHANGELOG.
 
 ## Quick Rules
 
