@@ -49,7 +49,7 @@ Built on [NENE2](https://github.com/hideyukiMORI/NENE2).
 | API contract | [`docs/openapi/openapi.yaml`](./docs/openapi/openapi.yaml) |
 | NENE2 inheritance | [`docs/inheritance-from-nene2.md`](./docs/inheritance-from-nene2.md) |
 | Workflow | [`docs/workflow.md`](./docs/workflow.md) |
-| Current work | [`docs/todo/current.md`](./docs/todo/current.md) |
+| Current work | private `nene-origin/internal-docs/trace/todo/current.md` |
 | Roadmap | [`docs/roadmap.md`](./docs/roadmap.md) |
 
 ## Local Ports
